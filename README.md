@@ -57,7 +57,8 @@ You need R with the packages `mixtools`, `mclust`, `tidyverse`, `mvtnorm` and `c
 - Each simulation in `Appendice.R` has two alternative lines: `read.csv(...)` loads the saved results from `Risultati/`, while `sim_2comp(...)` (or `sim_3comp(...)`) runs the simulation from scratch. Run only the one you need.
 - Running a simulation from scratch takes a while, because Stan is called 100 times. For the three-component and bivariate cases this can take more than two hours.
 - Comments and variable names in the code are in Italian (for example `Metodo` = method, `Stima` = estimate, `tempo` = time).
-## Thesis
  
-The full thesis is in Italian. Chapters 1–4 cover the theory: the frequentist and Bayesian interpretations of probability, finite mixture models and identifiability, the EM algorithm, and MCMC methods. Chapter 5 contains the simulation study that this code implements.
+## Thesis
+
+The full thesis (in Italian) is available here: [Tesi_Ravelli.pdf](Tesi_Ravelli.pdf). Chapters 1–4 cover the theory: the frequentist and Bayesian interpretations of probability, finite mixture models and identifiability, the EM algorithm, and MCMC methods. Chapter 5 contains the simulation study that this code implements.
  
